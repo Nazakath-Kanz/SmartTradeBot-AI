@@ -1,0 +1,19 @@
+# Secrets — never commit real credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Logs
+# NOTE: we WANT to submit sample logs for this assessment — see README
+# for how to explicitly add them with `git add -f`.
+
+# OS / editor
+.DS_Store
+.vscode/
